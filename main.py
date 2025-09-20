@@ -9,6 +9,7 @@ from auth import get_db, authenticate_user, create_access_token, get_password_ha
 from schemas import Token, ItemCreate, Item, OrderCreate, OrderOut
 
 app = FastAPI()
+print("Open http://127.0.0.1:8000/docs")
 
 database.init_db()
 
